@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "question": "What does MERN stand for?",
+    "options": [
+      { "id": 0, "value": "MongoDB Express React Node" },
+      { "id": 1, "value": "MySQL Express React Node" },
+      { "id": 2, "value": "MongoDB Electron React Node" },
+      { "id": 3, "value": "MongoDB Express Redux Node" }
+    ],
+    "Answer": "MongoDB Express React Node"
+  },
+  {
+    "id": 2,
+    "question": "Which database is used in the MERN stack?",
+    "options": [
+      { "id": 0, "value": "MySQL" },
+      { "id": 1, "value": "PostgreSQL" },
+      { "id": 2, "value": "MongoDB" },
+      { "id": 3, "value": "Oracle" }
+    ],
+    "Answer": "MongoDB"
+  },
+  {
+    "id": 3,
+    "question": "Which library is used for frontend development in MERN?",
+    "options": [
+      { "id": 0, "value": "Angular" },
+      { "id": 1, "value": "Vue" },
+      { "id": 2, "value": "React" },
+      { "id": 3, "value": "Django" }
+    ],
+    "Answer": "React"
+  },
+  {
+    "id": 4,
+    "question": "Which runtime environment is used in MERN stack?",
+    "options": [
+      { "id": 0, "value": "Java" },
+      { "id": 1, "value": "Python" },
+      { "id": 2, "value": "Node.js" },
+      { "id": 3, "value": "PHP" }
+    ],
+    "Answer": "Node.js"
+  },
+  {
+    "id": 5,
+    "question": "Which framework is used with Node.js in MERN?",
+    "options": [
+      { "id": 0, "value": "Laravel" },
+      { "id": 1, "value": "Express.js" },
+      { "id": 2, "value": "Spring" },
+      { "id": 3, "value": "Flask" }
+    ],
+    "Answer": "Express.js"
+  },
+  {
+    "id": 6,
+    "question": "Which hook is used to manage state in React?",
+    "options": [
+      { "id": 0, "value": "useEffect" },
+      { "id": 1, "value": "useRef" },
+      { "id": 2, "value": "useState" },
+      { "id": 3, "value": "useMemo" }
+    ],
+    "Answer": "useState"
+  },
+  {
+    "id": 7,
+    "question": "Which method is commonly used to fetch API data in React?",
+    "options": [
+      { "id": 0, "value": "getData()" },
+      { "id": 1, "value": "fetch()" },
+      { "id": 2, "value": "read()" },
+      { "id": 3, "value": "connect()" }
+    ],
+    "Answer": "fetch()"
+  },
+  {
+    "id": 8,
+    "question": "Which package is commonly used for routing in React?",
+    "options": [
+      { "id": 0, "value": "react-router-dom" },
+      { "id": 1, "value": "express-router" },
+      { "id": 2, "value": "node-router" },
+      { "id": 3, "value": "mongoose-router" }
+    ],
+    "Answer": "react-router-dom"
+  },
+  {
+    "id": 9,
+    "question": "Which package is used to interact with MongoDB in Node.js?",
+    "options": [
+      { "id": 0, "value": "mongoose" },
+      { "id": 1, "value": "nodemon" },
+      { "id": 2, "value": "cors" },
+      { "id": 3, "value": "bcrypt" }
+    ],
+    "Answer": "mongoose"
+  },
+  {
+    "id": 10,
+    "question": "Which command is used to initialize a Node.js project?",
+    "options": [
+      { "id": 0, "value": "node start" },
+      { "id": 1, "value": "npm init" },
+      { "id": 2, "value": "npm create" },
+      { "id": 3, "value": "node init" }
+    ],
+    "Answer": "npm init"
+  }
+]
